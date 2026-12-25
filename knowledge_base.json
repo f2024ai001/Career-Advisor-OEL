@@ -1,0 +1,67 @@
+{
+  "field_weights": {"skills": 3, "interests": 2, "subjects": 1},
+  "aliases": {
+    "ml": "machine learning", "ai": "artificial intelligence", "js": "javascript",
+    "maths": "mathematics", "math": "mathematics", "stats": "statistics",
+    "dsa": "data structures", "oop": "object oriented programming",
+    "ux": "user experience", "ui": "user interface", "db": "databases",
+    "dl": "deep learning", "nlp": "natural language processing",
+    "os": "operating systems", "infosec": "security"
+  },
+  "domains": {
+    "Data Scientist": {
+      "signals": {"statistics": 3, "data analysis": 3, "pandas": 3, "visualization": 2, "probability": 2, "mathematics": 1, "sql": 2, "excel": 1, "data": 2, "python": 1, "machine learning": 2, "research": 1},
+      "roadmap": {
+        "Beginner": ["Python for data analysis (NumPy, pandas)", "Descriptive statistics and probability", "SQL basics"],
+        "Intermediate": ["Exploratory data analysis and visualization", "Inferential statistics", "Regression and classification with scikit-learn"],
+        "Advanced": ["Feature engineering and model evaluation", "Time series forecasting", "Experiment design (A/B testing)"]
+      },
+      "project": "Analyse a public air-quality dataset and forecast the next 7 days."
+    },
+    "ML / AI Engineer": {
+      "signals": {"machine learning": 3, "deep learning": 3, "artificial intelligence": 3, "neural networks": 3, "computer vision": 3, "natural language processing": 3, "tensorflow": 3, "pytorch": 3, "python": 2, "mathematics": 1, "linear algebra": 2, "robotics": 2},
+      "roadmap": {
+        "Beginner": ["Python programming for AI", "Linear algebra and calculus essentials", "Introduction to machine learning"],
+        "Intermediate": ["Supervised and unsupervised learning", "Neural networks with PyTorch", "Model evaluation and tuning"],
+        "Advanced": ["CNNs and transformers", "MLOps: serving and monitoring models", "Research paper replication"]
+      },
+      "project": "Train an image classifier and serve it through a small API."
+    },
+    "Software Engineer": {
+      "signals": {"programming": 3, "java": 3, "c++": 3, "data structures": 3, "algorithms": 3, "object oriented programming": 3, "software": 2, "git": 2, "javascript": 2, "web development": 2, "backend": 3, "databases": 2, "python": 1},
+      "roadmap": {
+        "Beginner": ["Programming fundamentals in one language", "Object oriented programming", "Git and GitHub"],
+        "Intermediate": ["Data structures and algorithms", "Databases and REST APIs", "Software testing"],
+        "Advanced": ["System design", "Design patterns and architecture", "Open source contribution"]
+      },
+      "project": "Build a library management system with a database and unit tests."
+    },
+    "UI/UX Designer": {
+      "signals": {"design": 3, "figma": 3, "user experience": 3, "user interface": 3, "wireframing": 3, "prototyping": 3, "graphic design": 3, "creativity": 2, "drawing": 2, "psychology": 2, "html": 1, "css": 2},
+      "roadmap": {
+        "Beginner": ["Design principles: colour, type, layout", "Figma fundamentals", "Wireframing"],
+        "Intermediate": ["User research and personas", "Interactive prototyping", "Usability testing"],
+        "Advanced": ["Design systems", "Accessibility (WCAG)", "Portfolio case studies"]
+      },
+      "project": "Redesign a university portal and test it with five students."
+    },
+    "Cybersecurity Analyst": {
+      "signals": {"security": 3, "cybersecurity": 3, "networking": 3, "ethical hacking": 3, "cryptography": 3, "linux": 2, "forensics": 3, "computer networks": 3, "operating systems": 2, "firewalls": 3},
+      "roadmap": {
+        "Beginner": ["Computer networking basics", "Linux command line", "Security fundamentals"],
+        "Intermediate": ["Network defence and monitoring", "Cryptography", "Web application security"],
+        "Advanced": ["Incident response", "Digital forensics", "Authorised penetration testing labs"]
+      },
+      "project": "Write a log analyser that flags repeated failed logins."
+    },
+    "Cloud / DevOps Engineer": {
+      "signals": {"cloud": 3, "aws": 3, "azure": 3, "docker": 3, "kubernetes": 3, "devops": 3, "linux": 2, "automation": 2, "operating systems": 2, "networking": 1, "git": 1},
+      "roadmap": {
+        "Beginner": ["Linux and shell scripting", "Networking basics", "Cloud fundamentals"],
+        "Intermediate": ["Docker containers", "CI/CD pipelines", "One cloud platform in depth"],
+        "Advanced": ["Kubernetes", "Infrastructure as code", "Monitoring and reliability"]
+      },
+      "project": "Containerise a web app and deploy it with an automated pipeline."
+    }
+  }
+}
